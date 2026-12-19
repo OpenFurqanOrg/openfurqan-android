@@ -1,5 +1,19 @@
 # What's new in OpenFurqan for Android
 
+## 1.0.12 — 19 December 2026
+### New
+- **Themes in eleven colours,** among them turquoise, saffron, indigo and Taif rose. Each comes by
+  day, at night and deep.
+- **35 app icons** to choose from, in the same colours. The app's own icon is now a flat teal.
+- **Made for tablets and open foldables:** pages keep a calm reading column, and the surah list runs
+  two across. Turn a tablet sideways and the Mushaf shows two pages side by side.
+- **A second translation on a shared ayah's card,** in any language, and nine card colours in place
+  of three.
+
+### Changed
+- **Pages load in the shape of what is coming,** so nothing jumps when it arrives.
+- **Word by word arrives with the ayahs,** so the page no longer moves down as you begin to read.
+
 ## 1.0.11 — 17 November 2026
 ### New
 - **Rate OpenFurqan without leaving it:** Google Play's own rating sheet, offered rarely and only at
