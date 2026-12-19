@@ -32,6 +32,8 @@ its meaning and root, read the hadith beside each ayah, and compare translations
 - 48 tafsirs, among them Ibn Kathir, Maarif-ul-Quran, Tazkirul Quran, al-Muyassar, al-Tabari, al-Qurtubi and as-Sa'di
 - Word-by-word meanings and transliteration under every ayah
 - The Madani or the IndoPak script, a choice of Arabic fonts, tajweed colours and a quiet focus mode
+- Themes in eleven colours, each by day, at night and deep, with 35 app icons to choose from
+- Made for tablets and open foldables too: turn a tablet sideways and the Mushaf shows two pages side by side
 
 ## Listen
 - 16 reciters, among them Mishary Alafasy, Abdul Basit, Al-Husary, Al-Minshawi, As-Sudais and Saad Al-Ghamdi, the text following the recitation, most word by word
