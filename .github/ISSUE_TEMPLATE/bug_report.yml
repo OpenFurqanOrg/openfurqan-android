@@ -22,7 +22,7 @@ body:
     id: version
     attributes:
       label: App version
-      description: In Settings, at the bottom (for example 1.0.12).
+      description: In Settings, at the bottom (for example 1.0.13).
     validations:
       required: true
   - type: input
@@ -41,3 +41,4 @@ body:
         - বাংলা
         - हिन्दी
         - اردو
+        - Bahasa Indonesia

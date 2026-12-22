@@ -57,7 +57,7 @@ its meaning and root, read the hadith beside each ayah, and compare translations
 No account, no ads, no tracking. Your notes, bookmarks, recordings and progress stay on your phone.
 [Privacy policy](https://openfurqan.com/privacy)
 
-The app is in English, বাংলা, हिन्दी and اردو.
+The app is in English, বাংলা, हिन्दी, اردو and Bahasa Indonesia.
 
 ## Feedback
 - **Found a bug?** [Report it](../../issues/new?template=bug_report.yml)
