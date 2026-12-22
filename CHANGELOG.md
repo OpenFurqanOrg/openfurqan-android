@@ -1,5 +1,37 @@
 # What's new in OpenFurqan for Android
 
+## 1.0.13 — 22 December 2026
+### New
+- **The app speaks Indonesian:** every screen, with the Kemenag translation built in, and hadith
+  from al-Bukhari, Muslim and at-Tirmidhi in Indonesian where there is a translation.
+- **Every surah keeps its own reading place:** its row on Read says where you left it, and opens
+  there. A quick look at an ayah from a search no longer replaces Continue reading.
+- **The window for translations, tafsir and hadith takes any height:** drag its top edge, and it
+  opens at that height next time.
+- **Go to any juz or page from Read's search:** type juz 30, page 300, or a number alone, in any of
+  the app's languages.
+
+### Changed
+- **The page follows the reciter line by line,** so the words being recited stay on the screen
+  through the longest ayahs, with every reciter whose words light up.
+- **A surah opens straight at your ayah,** and the line you are reading stays where it is when you
+  change the text size.
+- **Next and previous change the ayah at once** in the translations, tafsir and hadith window, and
+  every window slides away when you close it.
+- **Easier to read:** translations are darker and set closer, and the gaps between words in tafsir
+  and hadith are far smaller.
+- **Every tap shows,** and two quick taps no longer open a page twice.
+- **The circle that ends an ayah in the classic IndoPak style** is smaller, clear of the pause mark.
+
+### Fixed
+- **The Quran text:** three misspelled words are corrected, in 5:52, 11:13 and 80:25. In the Mushaf
+  view, about 340 words that had lost their tanween now show it.
+- **The alif (ٱ) and the pause marks** come from a Quran font, no longer from the phone's own, on
+  Android 10 and newer.
+- **The Hafs font** now shows in the surah and juz readers too, and draws no black dots.
+- The juz reader follows the ayah being recited, not the one after it.
+- Ayahs read today counts every ayah of a Mushaf page, where it counted one.
+
 ## 1.0.12 — 19 December 2026
 ### New
 - **Themes in eleven colours,** among them turquoise, saffron, indigo and Taif rose. Each comes by
